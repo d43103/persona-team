@@ -1,0 +1,5 @@
+{
+  "name": "persona-team",
+  "description": "페르소나 기반 에이전트 팀 생성 플러그인. 마크다운으로 정의된 페르소나를 자유롭게 조합하여 에이전트 팀을 구성합니다.",
+  "commands": ["commands"]
+}
